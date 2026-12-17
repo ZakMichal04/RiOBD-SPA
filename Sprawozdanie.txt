@@ -27,3 +27,15 @@ Podział ról
 	3. Terapeuta - osoba wykomująca usługi
 	4. Recepcja - obsługa klientów, dopasowywanie do grafika
 	5. Klient - użytkonik korzystający z usług placówki
+
+
+Diagram tabel
+	KLIENCI
+	ADRES
+	PRACOWNICY
+	STANOWISKO
+	SPECJALIZACJE
+	ZABIEGI
+	REZERWACJE
+	GABINET
+	
