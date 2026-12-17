@@ -1,0 +1,29 @@
+SPA
+
+Opis projektu
+	Obsługa rezerwacji, planowanie grafiku terapeutów i zarządzanie ofertą zabiegów oraz płatności	
+
+	1. Zarządzanie bazą klientów
+	2. Zarządzanie personelem oraz  zasobami placówki
+	3. Katalog usług
+	4. Obsługa rezerwacji wielozabiegowych, wymagających wielu terminów oraz zabiegów 
+	5. Rozliczanie i raportowanie	
+
+
+Realizacja założeń	
+	1. Obsługa jednej lokalizacji
+	2. Zabiegi realizowane są jedynie w godzinach otwarcia ośrodka 9-17 i nie mogą wykraczać poza ten przedział. 
+	3. Przechowywanie cen historycznych
+	4. Brak możliwosci zarezerwowania gabinetu lub terapeuty, jeżeli już w wyznaczonych godzinach ma rezerwacje
+	5. Możliwosć anulowania wizyty przez klienta jest możliwa na conajmniej 48 godzin przed zabiegiem
+	6. Stworzenie poziomów zniżki lojalnościowej polegająca na dodaniu punktów za każde 15zł wydane w pojedyńczym rachunku.
+	   Punkty doliczane są po zmianie wartości STATUS w tabeli rezerwacji na zakonczone. Rabaty nie wygasają
+
+
+
+Podział ról
+	1. Administrator - obsługa bazy danych 
+	2. Kierownik - zarządzanie personelem i finansami ośrodka
+	3. Terapeuta - osoba wykomująca usługi
+	4. Recepcja - obsługa klientów, dopasowywanie do grafika
+	5. Klient - użytkonik korzystający z usług placówki
